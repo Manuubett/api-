@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Leagues</title>
+
+  <!-- API Sports Widget Script (required!) -->
+  <script src="https://widgets.api-sports.io/football.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    api-sports-widget {
+      display: block;
+      margin: 0 auto;
+      max-width: 900px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Football Leagues</h1>
+
+  <!-- 1️⃣ Config widget (must come first!) -->
+  <api-sports-widget 
+    data-type="config"
+    data-key="c88bd08bc3c033f5ce42f64949ee8b4e"
+    data-sport="football"
+    data-lang="en"
+    data-theme="white"
+    data-show-errors="true"
+    data-show-logos="true"
+  ></api-sports-widget>
+
+  <!-- 2️⃣ Leagues widget -->
+  <api-sports-widget data-type="leagues"></api-sports-widget>
+</body>
+</html>
